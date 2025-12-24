@@ -1,0 +1,1207 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-19 08:24+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: .\webapp\templates\webapp\add_questions.html:6
+#: .\webapp\templates\webapp\add_questions.html:14
+msgid "Add questions"
+msgstr "Добавить вопросы"
+
+#: .\webapp\templates\webapp\add_questions.html:16
+#: .\webapp\templates\webapp\edit_question.html:21
+#: .\webapp\templates\webapp\student_tests.html:299
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:91
+msgid "Test"
+msgstr "Тест"
+
+#: .\webapp\templates\webapp\add_questions.html:32
+msgid "correct"
+msgstr "правильный"
+
+#: .\webapp\templates\webapp\add_questions.html:36
+msgid "no answers yet"
+msgstr "ответов пока нет"
+
+#: .\webapp\templates\webapp\add_questions.html:48
+#: .\webapp\templates\webapp\student\tests.html:215
+msgid "Question"
+msgstr "Вопрос"
+
+#: .\webapp\templates\webapp\add_questions.html:51
+msgid "Type question here"
+msgstr "Введите вопрос здесь"
+
+#: .\webapp\templates\webapp\add_questions.html:56
+msgid "Answers (choose correct)"
+msgstr "Ответы (выберите правильный)"
+
+#: .\webapp\templates\webapp\add_questions.html:63
+msgid "Answer 1"
+msgstr "Ответ 1"
+
+#: .\webapp\templates\webapp\add_questions.html:72
+msgid "Answer 2"
+msgstr "Ответ 2"
+
+#: .\webapp\templates\webapp\add_questions.html:81
+msgid "Answer 3"
+msgstr "Ответ 3"
+
+#: .\webapp\templates\webapp\add_questions.html:90
+msgid "Answer 4"
+msgstr "Ответ 4"
+
+#: .\webapp\templates\webapp\add_questions.html:99
+msgid "Add question"
+msgstr "Добавить вопрос"
+
+#: .\webapp\templates\webapp\add_questions.html:108
+msgid "Finish & preview"
+msgstr "Завершить и предпросмотр"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:6
+msgid "Adaptive test"
+msgstr "Адаптивный тест"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:84
+#: .\webapp\templates\webapp\create_test.html:58
+#: .\webapp\templates\webapp\student\tests.html:214
+#: .\webapp\templates\webapp\student_tests.html:301
+#: .\webapp\templates\webapp\teacher_tests.html:203
+#: .\webapp\templates\webapp\topic_form.html:47
+#: .\webapp\templates\webapp\topics_list.html:35
+msgid "Difficulty"
+msgstr "Сложность"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:88
+msgid "Python"
+msgstr "Python"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:91
+msgid "difficulty"
+msgstr "сложность"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:6
+#: .\webapp\templates\webapp\test_finish.html:7
+msgid "Test Result"
+msgstr "Результат теста"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:91
+msgid "Test completed"
+msgstr "Тест завершён"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:100
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:134
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:107
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:106
+#: .\webapp\templates\webapp\test_preview.html:293
+msgid "Correct"
+msgstr "Правильно"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:106
+msgid "Incorrect"
+msgstr "Неправильно"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:112
+msgid "Total"
+msgstr "Всего"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:118
+#: .\webapp\templates\webapp\test_finish.html:138
+msgid "Go to main menu"
+msgstr "Перейти в главное меню"
+
+#: .\webapp\templates\webapp\change_profile_data.html:6
+#: .\webapp\templates\webapp\change_profile_data.html:89
+msgid "Change profile data"
+msgstr "Изменить данные профиля"
+
+#: .\webapp\templates\webapp\change_profile_data.html:90
+msgid "Update your email or password"
+msgstr "Обновите email или пароль"
+
+#: .\webapp\templates\webapp\change_profile_data.html:98
+msgid "Enter current email:"
+msgstr "Введите текущий email:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:99
+msgid "your email"
+msgstr "ваш email"
+
+#: .\webapp\templates\webapp\change_profile_data.html:101
+msgid "Enter current password:"
+msgstr "Введите текущий пароль:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:102
+msgid "your password"
+msgstr "ваш пароль"
+
+#: .\webapp\templates\webapp\change_profile_data.html:105
+#: .\webapp\templates\webapp\create_test.html:66
+msgid "Next"
+msgstr "Далее"
+
+#: .\webapp\templates\webapp\change_profile_data.html:106
+#: .\webapp\templates\webapp\change_profile_data.html:126
+#: .\webapp\templates\webapp\student_progress.html:82
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:126
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:127
+#: .\webapp\templates\webapp\teacher_student_profile.html:123
+#: .\webapp\templates\webapp\topic_form.html:60
+msgid "Back"
+msgstr "Назад"
+
+#: .\webapp\templates\webapp\change_profile_data.html:118
+msgid "Enter new email:"
+msgstr "Введите новый email:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:119
+msgid "new email"
+msgstr "новый email"
+
+#: .\webapp\templates\webapp\change_profile_data.html:121
+msgid "Enter new password:"
+msgstr "Введите новый пароль:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:122
+msgid "new password"
+msgstr "новый пароль"
+
+#: .\webapp\templates\webapp\change_profile_data.html:125
+msgid "Update"
+msgstr "Обновить"
+
+#: .\webapp\templates\webapp\create_group.html:6
+#: .\webapp\templates\webapp\create_group.html:16
+#: .\webapp\templates\webapp\create_group.html:38
+#: .\webapp\templates\webapp\teacher_groups.html:246
+#: .\webapp\templates\webapp\teacher_groups.html:312
+msgid "Create group"
+msgstr "Создать группу"
+
+#: .\webapp\templates\webapp\create_group.html:26
+msgid "Name of group"
+msgstr "Название группы"
+
+#: .\webapp\templates\webapp\create_group.html:29
+msgid "e.g. PO2401"
+msgstr "например: PO2401"
+
+#: .\webapp\templates\webapp\create_group.html:33
+#: .\webapp\templates\webapp\login.html:86
+#: .\webapp\templates\webapp\login.html:88
+#: .\webapp\templates\webapp\login_role.html:113
+#: .\webapp\templates\webapp\login_role.html:115
+#: .\webapp\templates\webapp\statistics.html:136
+#: .\webapp\templates\webapp\student_my_group.html:208
+#: .\webapp\templates\webapp\teacher_auth.html:6
+#: .\webapp\templates\webapp\teacher_groups.html:6
+#: .\webapp\templates\webapp\teacher_login.html:6
+#: .\webapp\templates\webapp\teacher_menu.html:6
+#: .\webapp\templates\webapp\teacher_profile.html:6
+#: .\webapp\templates\webapp\teacher_profile.html:165
+#: .\webapp\templates\webapp\teacher_profile.html:166
+#: .\webapp\templates\webapp\teacher_register.html:6
+#: .\webapp\templates\webapp\teacher_student_profile.html:94
+msgid "Teacher"
+msgstr "Преподаватель"
+
+#: .\webapp\templates\webapp\create_group.html:41
+msgid "Back to groups"
+msgstr "Вернуться к группам"
+
+#: .\webapp\templates\webapp\create_test.html:6
+#: .\webapp\templates\webapp\create_test.html:16
+#: .\webapp\templates\webapp\teacher_groups.html:247
+#: .\webapp\templates\webapp\teacher_menu.html:158
+#: .\webapp\templates\webapp\teacher_menu.html:159
+msgid "Create test"
+msgstr "Создать тест"
+
+#: .\webapp\templates\webapp\create_test.html:20
+msgid "Test has been created successfully"
+msgstr "Тест успешно создан"
+
+#: .\webapp\templates\webapp\create_test.html:28
+msgid "Test name"
+msgstr "Название теста"
+
+#: .\webapp\templates\webapp\create_test.html:30
+msgid "Beginner level (Python basics)"
+msgstr "Начальный уровень (основы Python)"
+
+#: .\webapp\templates\webapp\create_test.html:34
+#: .\webapp\templates\webapp\statistics.html:147
+#: .\webapp\templates\webapp\student_my_group.html:254
+#: .\webapp\templates\webapp\student_progress.html:70
+#: .\webapp\templates\webapp\student_tests.html:300
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:92
+#: .\webapp\templates\webapp\teacher_student_profile.html:100
+#: .\webapp\templates\webapp\teacher_tests.html:199
+msgid "Topic"
+msgstr "Тема"
+
+#: .\webapp\templates\webapp\create_test.html:36
+msgid "Select topic"
+msgstr "Выберите тему"
+
+#: .\webapp\templates\webapp\create_test.html:44
+msgid "Time limit (minutes)"
+msgstr "Ограничение по времени (минуты)"
+
+#: .\webapp\templates\webapp\create_test.html:46
+#: .\webapp\templates\webapp\teacher_tests.html:216
+msgid "No limit"
+msgstr "Без ограничения"
+
+#: .\webapp\templates\webapp\create_test.html:47
+#: .\webapp\templates\webapp\create_test.html:48
+#: .\webapp\templates\webapp\create_test.html:49
+#: .\webapp\templates\webapp\create_test.html:50
+#: .\webapp\templates\webapp\create_test.html:51
+#: .\webapp\templates\webapp\create_test.html:52
+#: .\webapp\templates\webapp\create_test.html:53
+msgid "min"
+msgstr "мин"
+
+#: .\webapp\templates\webapp\create_test.html:60
+msgid "Beginner"
+msgstr "Начальный"
+
+#: .\webapp\templates\webapp\create_test.html:61
+msgid "Medium"
+msgstr "Средний"
+
+#: .\webapp\templates\webapp\create_test.html:62
+msgid "Advanced"
+msgstr "Продвинутый"
+
+#: .\webapp\templates\webapp\create_test.html:70
+#: .\webapp\templates\webapp\settings.html:138
+#: .\webapp\templates\webapp\statistics.html:164
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:136
+#: .\webapp\templates\webapp\student_menu.html:6
+#: .\webapp\templates\webapp\student_menu.html:197
+#: .\webapp\templates\webapp\student_my_group.html:272
+#: .\webapp\templates\webapp\student_profile.html:68
+#: .\webapp\templates\webapp\student_tests.html:318
+#: .\webapp\templates\webapp\teacher_groups.html:307
+#: .\webapp\templates\webapp\teacher_groups.html:315
+#: .\webapp\templates\webapp\teacher_menu.html:6
+#: .\webapp\templates\webapp\teacher_menu.html:149
+#: .\webapp\templates\webapp\teacher_profile.html:195
+#: .\webapp\templates\webapp\teacher_profile.html:197
+#: .\webapp\templates\webapp\teacher_students.html:206
+#: .\webapp\templates\webapp\teacher_tests.html:243
+#: .\webapp\templates\webapp\test_take.html:250
+#: .\webapp\templates\webapp\topics_list.html:64
+msgid "Main menu"
+msgstr "Главное меню"
+
+#: .\webapp\templates\webapp\edit_question.html:6
+#: .\webapp\templates\webapp\edit_question.html:16
+msgid "Edit question"
+msgstr "Редактировать вопрос"
+
+#: .\webapp\templates\webapp\edit_question.html:18
+msgid "You can change the text of the question and answers."
+msgstr "Вы можете изменить текст вопроса и ответов."
+
+#: .\webapp\templates\webapp\edit_question.html:28
+msgid "Question text"
+msgstr "Текст вопроса"
+
+#: .\webapp\templates\webapp\edit_question.html:35
+msgid "Answers"
+msgstr "Ответы"
+
+#: .\webapp\templates\webapp\edit_question.html:40
+msgid "Answer"
+msgstr "Ответ"
+
+#: .\webapp\templates\webapp\edit_question.html:54
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:115
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:115
+msgid "Correct answer"
+msgstr "Правильный ответ"
+
+#: .\webapp\templates\webapp\edit_question.html:58
+msgid "No answers to edit."
+msgstr "Нет ответов для редактирования."
+
+#: .\webapp\templates\webapp\edit_question.html:62
+#: .\webapp\templates\webapp\topic_form.html:54
+msgid "Save"
+msgstr "Сохранить"
+
+#: .\webapp\templates\webapp\edit_question.html:68
+msgid "Cancel"
+msgstr "Отмена"
+
+#: .\webapp\templates\webapp\index.html:6
+msgid "Welcome"
+msgstr "Добро пожаловать"
+
+#: .\webapp\templates\webapp\index.html:97
+msgid "CodeSmartStudy hero"
+msgstr "Баннер CodeSmartStudy"
+
+#: .\webapp\templates\webapp\index.html:101
+msgid "Welcome to"
+msgstr "Добро пожаловать в"
+
+#: .\webapp\templates\webapp\index.html:105
+msgid "Start"
+msgstr "Начать"
+
+#: .\webapp\templates\webapp\login.html:6
+#: .\webapp\templates\webapp\login.html:81
+#: .\webapp\templates\webapp\login_role.html:6
+#: .\webapp\templates\webapp\login_role.html:108
+msgid "Login as"
+msgstr "Войти как"
+
+#: .\webapp\templates\webapp\login.html:93
+#: .\webapp\templates\webapp\login.html:95
+#: .\webapp\templates\webapp\login_role.html:121
+#: .\webapp\templates\webapp\login_role.html:123
+#: .\webapp\templates\webapp\statistics.html:142
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:117
+#: .\webapp\templates\webapp\student_auth.html:6
+#: .\webapp\templates\webapp\student_login.html:6
+#: .\webapp\templates\webapp\student_login.html:16
+#: .\webapp\templates\webapp\student_menu.html:6
+#: .\webapp\templates\webapp\student_my_group.html:6
+#: .\webapp\templates\webapp\student_profile.html:43
+#: .\webapp\templates\webapp\student_profile.html:44
+#: .\webapp\templates\webapp\student_register.html:6
+#: .\webapp\templates\webapp\student_tests.html:6
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:89
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:89
+#: .\webapp\templates\webapp\teacher_student_profile.html:47
+#: .\webapp\templates\webapp\teacher_student_profile.html:83
+msgid "Student"
+msgstr "Студент"
+
+#: .\webapp\templates\webapp\login_role.html:109
+msgid "Choose your role to continue"
+msgstr "Выберите роль, чтобы продолжить"
+
+#: .\webapp\templates\webapp\login_role.html:116
+msgid "Create tests, manage groups and view statistics"
+msgstr "Создавайте тесты, управляйте группами и просматривайте статистику"
+
+#: .\webapp\templates\webapp\login_role.html:124
+msgid "Take tests, track progress and see your group"
+msgstr "Проходите тесты, отслеживайте прогресс и смотрите свою группу"
+
+#: .\webapp\templates\webapp\schedule_test.html:6
+#, python-format
+msgid "Schedule test – %(test.title)s"
+msgstr "Назначить тест — %(test.title)s"
+
+#: .\webapp\templates\webapp\schedule_test.html:41
+msgid "Schedule test"
+msgstr "Назначить тест"
+
+#: .\webapp\templates\webapp\schedule_test.html:54
+#: .\webapp\templates\webapp\statistics.html:143
+#: .\webapp\templates\webapp\student_my_group.html:203
+#: .\webapp\templates\webapp\student_profile.html:53
+#: .\webapp\templates\webapp\student_tests.html:306
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:90
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:90
+#: .\webapp\templates\webapp\teacher_student_profile.html:57
+#: .\webapp\templates\webapp\teacher_students.html:168
+msgid "Group"
+msgstr "Группа"
+
+#: .\webapp\templates\webapp\schedule_test.html:56
+msgid "Choose group"
+msgstr "Выберите группу"
+
+#: .\webapp\templates\webapp\schedule_test.html:64
+msgid "Date & time"
+msgstr "Дата и время"
+
+#: .\webapp\templates\webapp\schedule_test.html:68
+msgid "Schedule"
+msgstr "Назначить"
+
+#: .\webapp\templates\webapp\schedule_test.html:72
+msgid "Back to my tests"
+msgstr "Назад к моим тестам"
+
+#: .\webapp\templates\webapp\settings.html:7
+#: .\webapp\templates\webapp\settings.html:83
+#: .\webapp\templates\webapp\student_menu.html:192
+#: .\webapp\templates\webapp\student_menu.html:193
+#: .\webapp\templates\webapp\teacher_menu.html:144
+#: .\webapp\templates\webapp\teacher_menu.html:145
+msgid "Settings"
+msgstr "Настройки"
+
+#: .\webapp\templates\webapp\settings.html:90
+msgid "Language"
+msgstr "Язык"
+
+#: .\webapp\templates\webapp\settings.html:121
+#: .\webapp\templates\webapp\student_login.html:33
+#: .\webapp\templates\webapp\student_register.html:149
+#: .\webapp\templates\webapp\teacher_login.html:110
+#: .\webapp\templates\webapp\teacher_register.html:132
+msgid "Password"
+msgstr "Пароль"
+
+#: .\webapp\templates\webapp\settings.html:128
+msgid "Change profile"
+msgstr "Изменить профиль"
+
+#: .\webapp\templates\webapp\settings.html:132
+msgid "Log out"
+msgstr "Выйти"
+
+#: .\webapp\templates\webapp\statistics.html:6
+#: .\webapp\templates\webapp\statistics.html:39
+#: .\webapp\templates\webapp\teacher_menu.html:163
+#: .\webapp\templates\webapp\teacher_menu.html:164
+msgid "Statistics"
+msgstr "Статистика"
+
+#: .\webapp\templates\webapp\statistics.html:45
+msgid "Select test"
+msgstr "Выберите тест"
+
+#: .\webapp\templates\webapp\statistics.html:47
+#: .\webapp\templates\webapp\teacher_tests.html:189
+msgid "All tests"
+msgstr "Все тесты"
+
+#: .\webapp\templates\webapp\statistics.html:50
+#: .\webapp\templates\webapp\student_tests.html:244
+msgid "Teacher tests"
+msgstr "Тесты преподавателя"
+
+#: .\webapp\templates\webapp\statistics.html:64
+#: .\webapp\templates\webapp\student_tests.html:243
+msgid "Basic tests"
+msgstr "Базовые тесты"
+
+#: .\webapp\templates\webapp\statistics.html:78
+#: .\webapp\templates\webapp\teacher_students.html:194
+msgid "Select group"
+msgstr "Выберите группу"
+
+#: .\webapp\templates\webapp\statistics.html:80
+msgid "All groups"
+msgstr "Все группы"
+
+#: .\webapp\templates\webapp\statistics.html:91
+msgid "Select student"
+msgstr "Выберите студента"
+
+#: .\webapp\templates\webapp\statistics.html:93
+msgid "All students"
+msgstr "Все студенты"
+
+#: .\webapp\templates\webapp\statistics.html:103
+msgid "Show"
+msgstr "Показать"
+
+#: .\webapp\templates\webapp\statistics.html:108
+#: .\webapp\templates\webapp\student_progress.html:38
+msgid "Total attempts"
+msgstr "Всего попыток"
+
+#: .\webapp\templates\webapp\statistics.html:113
+#: .\webapp\templates\webapp\student_progress.html:48
+msgid "Average score"
+msgstr "Средний балл"
+
+#: .\webapp\templates\webapp\statistics.html:120
+#: .\webapp\templates\webapp\student_my_group.html:215
+#: .\webapp\templates\webapp\teacher_menu.html:153
+#: .\webapp\templates\webapp\teacher_menu.html:154
+#: .\webapp\templates\webapp\teacher_students.html:148
+msgid "Students"
+msgstr "Студенты"
+
+#: .\webapp\templates\webapp\statistics.html:125
+#: .\webapp\templates\webapp\student_menu.html:203
+#: .\webapp\templates\webapp\student_menu.html:207
+#: .\webapp\templates\webapp\student_my_group.html:220
+#: .\webapp\templates\webapp\student_tests.html:6
+#: .\webapp\templates\webapp\student_tests.html:240
+msgid "Tests"
+msgstr "Тесты"
+
+#: .\webapp\templates\webapp\statistics.html:130
+#: .\webapp\templates\webapp\teacher_student_profile.html:88
+msgid "Attempts overview"
+msgstr "Обзор попыток"
+
+#: .\webapp\templates\webapp\statistics.html:136
+#: .\webapp\templates\webapp\teacher_student_profile.html:94
+msgid "Basic"
+msgstr "Базовый"
+
+#: .\webapp\templates\webapp\statistics.html:148
+#: .\webapp\templates\webapp\student_tests.html:302
+#: .\webapp\templates\webapp\teacher_student_profile.html:101
+msgid "Author"
+msgstr "Автор"
+
+#: .\webapp\templates\webapp\statistics.html:149
+#: .\webapp\templates\webapp\student_progress.html:74
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:93
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:92
+#: .\webapp\templates\webapp\teacher_student_profile.html:102
+msgid "Score"
+msgstr "Баллы"
+
+#: .\webapp\templates\webapp\statistics.html:150
+#: .\webapp\templates\webapp\student_progress.html:73
+#: .\webapp\templates\webapp\teacher_student_profile.html:103
+msgid "Date"
+msgstr "Дата"
+
+#: .\webapp\templates\webapp\statistics.html:153
+#: .\webapp\templates\webapp\statistics.html:155
+#: .\webapp\templates\webapp\teacher_student_profile.html:108
+#: .\webapp\templates\webapp\teacher_student_profile.html:113
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: .\webapp\templates\webapp\statistics.html:160
+msgid "No attempts yet."
+msgstr "Попыток пока нет."
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:6
+msgid "Teacher Test – Result"
+msgstr "Тест преподавателя — Результат"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:121
+msgid "Teacher test result"
+msgstr "Результат теста преподавателя"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:132
+msgid "Total questions"
+msgstr "Всего вопросов"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:133
+msgid "Answered"
+msgstr "Отвечено"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:135
+msgid "Wrong (incl. unanswered)"
+msgstr "Неверно (включая без ответа)"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:138
+msgid "Back to tests"
+msgstr "Назад к тестам"
+
+#: .\webapp\templates\webapp\student\tests.html:6
+#: .\webapp\templates\webapp\student_progress.html:65
+msgid "Teacher test"
+msgstr "Тест преподавателя"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:6
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:114
+msgid "AIStatHelper"
+msgstr "AIStatHelper"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:118
+msgid "Generated"
+msgstr "Сгенерировано"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:119
+msgid "Python attempts (Teacher)"
+msgstr "Попытки Python (преподаватель)"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:120
+msgid "Python attempts (Basic)"
+msgstr "Попытки Python (базовые)"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:121
+msgid "Top wrong frequency"
+msgstr "Самые частые ошибки"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:126
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:190
+msgid "Analyze"
+msgstr "Анализировать"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:131
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:146
+msgid "Refresh"
+msgstr "Обновить"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:141
+msgid "Error"
+msgstr "Ошибка"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:146
+msgid "Progress has changed. Press"
+msgstr "Прогресс изменился. Нажмите"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:146
+msgid "to update analysis."
+msgstr "чтобы обновить анализ."
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:152
+msgid "Summary"
+msgstr "Итог"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:158
+msgid "Weak topics"
+msgstr "Слабые темы"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:162
+msgid "Why weak"
+msgstr "Почему слабые"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:163
+msgid "Explanation"
+msgstr "Объяснение"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:166
+msgid "Mini tasks"
+msgstr "Мини-задания"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:180
+msgid "Priority plan"
+msgstr "План приоритетов"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:190
+msgid "Press"
+msgstr "Нажмите"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:190
+msgid "to get your personal Python analysis."
+msgstr "чтобы получить ваш персональный анализ Python."
+
+#: .\webapp\templates\webapp\student_auth.html:6
+#: .\webapp\templates\webapp\teacher_auth.html:6
+msgid "Auth choice"
+msgstr "Выбор авторизации"
+
+#: .\webapp\templates\webapp\student_auth.html:20
+#: .\webapp\templates\webapp\teacher_auth.html:75
+msgid "Sign in"
+msgstr "Войти"
+
+#: .\webapp\templates\webapp\student_auth.html:21
+#: .\webapp\templates\webapp\teacher_auth.html:79
+msgid "Registration"
+msgstr "Регистрация"
+
+#: .\webapp\templates\webapp\student_login.html:6
+#: .\webapp\templates\webapp\student_login.html:16
+#: .\webapp\templates\webapp\student_login.html:41
+#: .\webapp\templates\webapp\student_register.html:178
+#: .\webapp\templates\webapp\teacher_login.html:6
+#: .\webapp\templates\webapp\teacher_login.html:118
+#: .\webapp\templates\webapp\teacher_register.html:148
+msgid "Login"
+msgstr "Вход"
+
+#: .\webapp\templates\webapp\student_login.html:23
+#: .\webapp\templates\webapp\student_profile.html:60
+#: .\webapp\templates\webapp\student_register.html:159
+#: .\webapp\templates\webapp\teacher_profile.html:175
+#: .\webapp\templates\webapp\teacher_register.html:123
+#: .\webapp\templates\webapp\teacher_student_profile.html:62
+msgid "Email"
+msgstr "Email"
+
+#: .\webapp\templates\webapp\student_login.html:27
+#: .\webapp\templates\webapp\student_register.html:163
+#: .\webapp\templates\webapp\teacher_register.html:127
+msgid "email"
+msgstr "email"
+
+#: .\webapp\templates\webapp\student_login.html:37
+#: .\webapp\templates\webapp\student_register.html:153
+#: .\webapp\templates\webapp\teacher_login.html:114
+#: .\webapp\templates\webapp\teacher_register.html:136
+msgid "password"
+msgstr "пароль"
+
+#: .\webapp\templates\webapp\student_login.html:53
+#: .\webapp\templates\webapp\teacher_login.html:122
+msgid "Don't have an account?"
+msgstr "Нет аккаунта?"
+
+#: .\webapp\templates\webapp\student_login.html:54
+#: .\webapp\templates\webapp\student_register.html:6
+#: .\webapp\templates\webapp\student_register.html:168
+#: .\webapp\templates\webapp\teacher_login.html:123
+#: .\webapp\templates\webapp\teacher_register.html:6
+#: .\webapp\templates\webapp\teacher_register.html:101
+#: .\webapp\templates\webapp\teacher_register.html:141
+msgid "Register"
+msgstr "Зарегистрироваться"
+
+#: .\webapp\templates\webapp\student_menu.html:187
+#: .\webapp\templates\webapp\student_menu.html:188
+#: .\webapp\templates\webapp\student_profile.html:38
+#: .\webapp\templates\webapp\teacher_menu.html:134
+#: .\webapp\templates\webapp\teacher_menu.html:135
+#: .\webapp\templates\webapp\teacher_profile.html:6
+#: .\webapp\templates\webapp\teacher_profile.html:160
+#: .\webapp\templates\webapp\teacher_student_profile.html:42
+msgid "Profile"
+msgstr "Профиль"
+
+#: .\webapp\templates\webapp\student_menu.html:208
+msgid "View and take tests"
+msgstr "Просматривать и проходить тесты"
+
+#: .\webapp\templates\webapp\student_menu.html:216
+#: .\webapp\templates\webapp\student_menu.html:220
+#: .\webapp\templates\webapp\student_my_group.html:6
+#: .\webapp\templates\webapp\student_my_group.html:195
+msgid "My group"
+msgstr "Моя группа"
+
+#: .\webapp\templates\webapp\student_menu.html:221
+msgid "See your classmates and assigned tests"
+msgstr "Смотрите одногруппников и назначенные тесты"
+
+#: .\webapp\templates\webapp\student_my_group.html:198
+msgid "You are not assigned to any group yet."
+msgstr "Вы ещё не назначены ни в одну группу."
+
+#: .\webapp\templates\webapp\student_my_group.html:227
+msgid "Classmates"
+msgstr "Одногруппники"
+
+#: .\webapp\templates\webapp\student_my_group.html:239
+msgid "No classmates in this group yet."
+msgstr "В этой группе пока нет одногруппников."
+
+#: .\webapp\templates\webapp\student_my_group.html:245
+msgid "Assigned tests"
+msgstr "Назначенные тесты"
+
+#: .\webapp\templates\webapp\student_my_group.html:260
+#: .\webapp\templates\webapp\student_tests.html:308
+#: .\webapp\templates\webapp\teacher_tests.html:207
+msgid "Questions"
+msgstr "Вопросы"
+
+#: .\webapp\templates\webapp\student_my_group.html:266
+msgid "No assigned tests yet."
+msgstr "Назначенных тестов пока нет."
+
+#: .\webapp\templates\webapp\student_profile.html:6
+msgid "Student – Profile"
+msgstr "Студент — Профиль"
+
+#: .\webapp\templates\webapp\student_profile.html:48
+#: .\webapp\templates\webapp\teacher_profile.html:170
+#: .\webapp\templates\webapp\teacher_student_profile.html:52
+msgid "Nickname"
+msgstr "Никнейм"
+
+#: .\webapp\templates\webapp\student_profile.html:64
+msgid "Progress"
+msgstr "Прогресс"
+
+#: .\webapp\templates\webapp\student_progress.html:6
+msgid "Student – Progress"
+msgstr "Студент — Прогресс"
+
+#: .\webapp\templates\webapp\student_progress.html:34
+msgid "My progress"
+msgstr "Мой прогресс"
+
+#: .\webapp\templates\webapp\student_progress.html:43
+msgid "Completed tests"
+msgstr "Пройденные тесты"
+
+#: .\webapp\templates\webapp\student_progress.html:53
+msgid "Best result"
+msgstr "Лучший результат"
+
+#: .\webapp\templates\webapp\student_progress.html:58
+msgid "History"
+msgstr "История"
+
+#: .\webapp\templates\webapp\student_progress.html:65
+msgid "Basic test"
+msgstr "Базовый тест"
+
+#: .\webapp\templates\webapp\student_progress.html:78
+msgid "You haven't taken any tests yet."
+msgstr "Вы ещё не проходили ни одного теста."
+
+#: .\webapp\templates\webapp\student_register.html:130
+msgid "Create account"
+msgstr "Создать аккаунт"
+
+#: .\webapp\templates\webapp\student_register.html:131
+msgid "Register as a student to start taking tests"
+msgstr "Зарегистрируйтесь как студент, чтобы начать проходить тесты"
+
+#: .\webapp\templates\webapp\student_register.html:139
+#: .\webapp\templates\webapp\teacher_login.html:101
+#: .\webapp\templates\webapp\teacher_register.html:114
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: .\webapp\templates\webapp\student_register.html:143
+#: .\webapp\templates\webapp\teacher_login.html:105
+#: .\webapp\templates\webapp\teacher_register.html:118
+msgid "username"
+msgstr "имя пользователя"
+
+#: .\webapp\templates\webapp\student_register.html:177
+#: .\webapp\templates\webapp\teacher_register.html:146
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+#: .\webapp\templates\webapp\student_tests.html:252
+msgid "Python Basics"
+msgstr "Основы Python"
+
+#: .\webapp\templates\webapp\student_tests.html:262
+msgid "Logic and Data Structures"
+msgstr "Логика и структуры данных"
+
+#: .\webapp\templates\webapp\student_tests.html:272
+msgid "Files, Exceptions, Functions"
+msgstr "Файлы, исключения, функции"
+
+#: .\webapp\templates\webapp\student_tests.html:294
+#: .\webapp\templates\webapp\student_tests.html:295
+#: .\webapp\templates\webapp\student_tests.html:395
+msgid "Locked"
+msgstr "Заблокировано"
+
+#: .\webapp\templates\webapp\student_tests.html:307
+msgid "Time"
+msgstr "Время"
+
+#: .\webapp\templates\webapp\student_tests.html:314
+msgid "No teacher tests have been scheduled for your group yet."
+msgstr "Для вашей группы пока не назначено ни одного теста преподавателя."
+
+#: .\webapp\templates\webapp\student_tests.html:325
+#: .\webapp\templates\webapp\student_tests.html:405
+msgid "Test is locked yet"
+msgstr "Тест пока заблокирован"
+
+#: .\webapp\templates\webapp\student_tests.html:386
+msgid "Open"
+msgstr "Открыть"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:6
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:86
+msgid "Attempt preview"
+msgstr "Предпросмотр попытки"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:94
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:93
+msgid "Started"
+msgstr "Начато"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:95
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:94
+msgid "Finished"
+msgstr "Завершено"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:102
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:101
+#, python-format
+msgid "Q%(n)s."
+msgstr "В%(n)s."
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:107
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:106
+msgid "Wrong"
+msgstr "Неверно"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:112
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:111
+msgid "Student chose"
+msgstr "Студент выбрал"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:122
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:123
+msgid "No answers saved for this attempt."
+msgstr "Для этой попытки ответы не сохранены."
+
+#: .\webapp\templates\webapp\teacher_auth.html:70
+msgid "Choose an option to continue"
+msgstr "Выберите вариант, чтобы продолжить"
+
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:6
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:86
+msgid "Basic attempt preview"
+msgstr "Предпросмотр базовой попытки"
+
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:91
+msgid "Topic code"
+msgstr "Код темы"
+
+#: .\webapp\templates\webapp\teacher_groups.html:6
+#: .\webapp\templates\webapp\teacher_groups.html:212
+#: .\webapp\templates\webapp\teacher_menu.html:139
+#: .\webapp\templates\webapp\teacher_menu.html:140
+msgid "Groups"
+msgstr "Группы"
+
+#: .\webapp\templates\webapp\teacher_groups.html:230
+msgid "Open group"
+msgstr "Открыть группу"
+
+#: .\webapp\templates\webapp\teacher_groups.html:235
+msgid "students"
+msgstr "студенты"
+
+#: .\webapp\templates\webapp\teacher_groups.html:241
+msgid "No groups yet."
+msgstr "Групп пока нет."
+
+#: .\webapp\templates\webapp\teacher_groups.html:270
+#: .\webapp\templates\webapp\teacher_groups.html:271
+#: .\webapp\templates\webapp\teacher_students.html:180
+#: .\webapp\templates\webapp\teacher_students.html:181
+msgid "Open profile"
+msgstr "Открыть профиль"
+
+#: .\webapp\templates\webapp\teacher_groups.html:282
+msgid "No students in this group yet."
+msgstr "В этой группе пока нет студентов."
+
+#: .\webapp\templates\webapp\teacher_groups.html:288
+msgid "Remove selected"
+msgstr "Удалить выбранных"
+
+#: .\webapp\templates\webapp\teacher_groups.html:292
+msgid "Restore to"
+msgstr "Восстановить в"
+
+#: .\webapp\templates\webapp\teacher_groups.html:303
+msgid "Restore selected"
+msgstr "Восстановить выбранных"
+
+#: .\webapp\templates\webapp\teacher_groups.html:310
+msgid "Create a group to start."
+msgstr "Создайте группу, чтобы начать."
+
+#: .\webapp\templates\webapp\teacher_login.html:87
+msgid "Teacher login"
+msgstr "Вход для преподавателя"
+
+#: .\webapp\templates\webapp\teacher_login.html:91
+msgid "Enter your credentials to continue"
+msgstr "Введите данные для входа, чтобы продолжить"
+
+#: .\webapp\templates\webapp\teacher_menu.html:168
+#: .\webapp\templates\webapp\teacher_menu.html:169
+#: .\webapp\templates\webapp\topic_form.html:7
+#: .\webapp\templates\webapp\topic_form.html:26
+#: .\webapp\templates\webapp\topics_list.html:6
+#: .\webapp\templates\webapp\topics_list.html:24
+msgid "Topics"
+msgstr "Темы"
+
+#: .\webapp\templates\webapp\teacher_profile.html:181
+msgid "Number of tests"
+msgstr "Количество тестов"
+
+#: .\webapp\templates\webapp\teacher_profile.html:185
+msgid "Number of groups"
+msgstr "Количество групп"
+
+#: .\webapp\templates\webapp\teacher_profile.html:191
+#: .\webapp\templates\webapp\teacher_tests.html:188
+msgid "My tests"
+msgstr "Мои тесты"
+
+#: .\webapp\templates\webapp\teacher_register.html:102
+msgid "Teacher account"
+msgstr "Аккаунт преподавателя"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:6
+msgid "Student Profile"
+msgstr "Профиль студента"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:68
+msgid "Attempts"
+msgstr "Попытки"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:72
+msgid "Average"
+msgstr "Средний результат"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:79
+msgid "Best"
+msgstr "Лучший результат"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:119
+msgid "No progress yet."
+msgstr "Прогресса пока нет."
+
+#: .\webapp\templates\webapp\teacher_students.html:6
+msgid "Teacher – Students"
+msgstr "Преподаватель — Студенты"
+
+#: .\webapp\templates\webapp\teacher_students.html:187
+msgid "No students yet."
+msgstr "Студентов пока нет."
+
+#: .\webapp\templates\webapp\teacher_students.html:192
+msgid "Add selected students to group"
+msgstr "Добавить выбранных студентов в группу"
+
+#: .\webapp\templates\webapp\teacher_students.html:202
+msgid "Add to group"
+msgstr "Добавить в группу"
+
+#: .\webapp\templates\webapp\teacher_tests.html:6
+msgid "Teacher – My tests"
+msgstr "Преподаватель — Мои тесты"
+
+#: .\webapp\templates\webapp\teacher_tests.html:211
+msgid "Time limit"
+msgstr "Лимит времени"
+
+#: .\webapp\templates\webapp\teacher_tests.html:225
+msgid "Schedule / Reschedule"
+msgstr "Назначить / Переназначить"
+
+#: .\webapp\templates\webapp\teacher_tests.html:232
+#: .\webapp\templates\webapp\test_preview.html:303
+#: .\webapp\templates\webapp\topics_list.html:50
+msgid "Delete"
+msgstr "Удалить"
+
+#: .\webapp\templates\webapp\teacher_tests.html:238
+msgid "No tests available."
+msgstr "Тестов пока нет."
+
+#: .\webapp\templates\webapp\test_finish.html:122
+msgid "Test completed!"
+msgstr "Тест завершён!"
+
+#: .\webapp\templates\webapp\test_finish.html:126
+msgid "Beginner level"
+msgstr "Начальный уровень"
+
+#: .\webapp\templates\webapp\test_preview.html:6
+#, python-format
+msgid "Preview – %(title)s"
+msgstr "Предпросмотр — %(title)s"
+
+#: .\webapp\templates\webapp\test_preview.html:265
+msgid "Test preview"
+msgstr "Предпросмотр теста"
+
+#: .\webapp\templates\webapp\test_preview.html:266
+msgid "Review questions before publishing"
+msgstr "Проверьте вопросы перед публикацией"
+
+#: .\webapp\templates\webapp\test_preview.html:270
+#, python-format
+msgid "Test: %(title)s"
+msgstr "Тест: %(title)s"
+
+#: .\webapp\templates\webapp\test_preview.html:273
+#, python-format
+msgid "Questions: %(qcount)s"
+msgid_plural "Questions: %(qcount)s"
+msgstr[0] "Вопросов: %(qcount)s"
+msgstr[1] "Вопросов: %(qcount)s"
+
+#: .\webapp\templates\webapp\test_preview.html:297
+msgid "No answers yet"
+msgstr "Ответов пока нет"
+
+#: .\webapp\templates\webapp\test_preview.html:302
+#: .\webapp\templates\webapp\topic_form.html:7
+#: .\webapp\templates\webapp\topics_list.html:44
+msgid "Edit"
+msgstr "Редактировать"
+
+#: .\webapp\templates\webapp\test_preview.html:308
+msgid "No questions yet."
+msgstr "Вопросов пока нет."
+
+#: .\webapp\templates\webapp\test_preview.html:313
+msgid "Add another question"
+msgstr "Добавить ещё вопрос"
+
+#: .\webapp\templates\webapp\test_preview.html:320
+msgid "Publish & go to main menu"
+msgstr "Опубликовать и перейти в главное меню"
+
+#: .\webapp\templates\webapp\test_preview.html:324
+msgid "View my tests"
+msgstr "Перейти к моим тестам"
+
+#: .\webapp\templates\webapp\test_take.html:6
+#, python-format
+msgid "%(name)s – Test"
+msgstr "%(name)s — Тест"
+
+#: .\webapp\templates\webapp\test_take.html:228
+#, python-format
+msgid "Question %(qi)s / %(qt)s"
+msgstr "Вопрос %(qi)s / %(qt)s"
+
+#: .\webapp\templates\webapp\test_take.html:230
+msgid "ID"
+msgstr "ID"
+
+#: .\webapp\templates\webapp\topic_form.html:7
+msgid "Create"
+msgstr "Создать"
+
+#: .\webapp\templates\webapp\topic_form.html:30
+msgid "Edit topic"
+msgstr "Редактировать тему"
+
+#: .\webapp\templates\webapp\topic_form.html:32
+msgid "Create a topic"
+msgstr "Создать тему"
+
+#: .\webapp\templates\webapp\topic_form.html:40
+#: .\webapp\templates\webapp\topic_form.html:42
+msgid "Topic name"
+msgstr "Название темы"
+
+#: .\webapp\templates\webapp\topic_form.html:49
+msgid "e.g. Beginner, Intermediate"
+msgstr "например: Начальный, Средний"
+
+#: .\webapp\templates\webapp\topics_list.html:26
+msgid "All topics"
+msgstr "Все темы"
+
+#: .\webapp\templates\webapp\topics_list.html:55
+msgid "No topics yet."
+msgstr "Тем пока нет."
+
+#: .\webapp\templates\webapp\topics_list.html:60
+msgid "Create topic"
+msgstr "Создать тему"

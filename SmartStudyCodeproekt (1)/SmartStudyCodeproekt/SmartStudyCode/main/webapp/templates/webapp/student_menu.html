@@ -1,0 +1,195 @@
+{% load static i18n %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+  <meta charset="UTF-8">
+  <title>{% trans "Student" %} – {% trans "Main menu" %}</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <style>
+    .screen.student-menu-screen{
+      padding: 18px 16px;
+      align-items: stretch;
+    }
+
+    /* Top cards (оставил твой modern стиль) */
+    .student-top-cards{
+      width:100%;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+      margin-top:6px;
+      margin-bottom:14px;
+    }
+
+    .student-top-card{
+      background: rgba(255,255,255,.72);
+      border-radius:18px;
+      padding:14px 12px;
+      text-decoration:none;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      box-shadow:0 12px 24px rgba(148,163,184,.45);
+      border:1px solid rgba(148,163,184,.30);
+      transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+    .student-top-card:hover{
+      transform: translateY(-2px);
+      box-shadow:0 18px 30px rgba(148,163,184,.60);
+      filter: brightness(0.99);
+    }
+
+    .student-top-card img{
+      width:44px;
+      height:44px;
+      object-fit:contain;
+      border-radius:14px;
+      background:#eef4ff;
+      padding:8px;
+      flex:0 0 auto;
+    }
+
+    .student-top-card span{
+      font-size:15px;
+      font-weight:800;
+      color:#0f172a;
+      line-height:1.1;
+    }
+
+    /* Title */
+    .student-menu-title{
+      width:100%;
+      text-align:center;
+      font-size:28px;
+      font-weight:900;
+      color:#0f172a;
+      margin:8px 0 14px;
+      letter-spacing:.2px;
+    }
+
+    /* ===== Старый стиль "пилюль" для больших кнопок ===== */
+
+    .menu-actions{
+      width:100%;
+      max-width:360px;
+      margin: 6px auto 0;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    .menu-action{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      text-decoration:none;
+      border-radius:999px;
+      padding:18px 18px 14px;
+      box-shadow: 0 18px 34px rgba(15,23,42,.18);
+    }
+
+    /* Внутренняя зелёная плашка */
+    .menu-action__icon{
+      width:100%;
+      max-width:290px;
+      background:#01ff9e;
+      border-radius:28px;
+      padding:18px 12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .menu-action__icon img{
+      width:110px;
+      height:110px;
+      object-fit:contain;
+      filter:none;
+    }
+
+    .menu-action__text{
+      margin-top:10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .menu-action__title{
+      font-size:26px;
+      font-weight:900;
+      color:#0f172a;
+      line-height:1.1;
+    }
+
+    /* скрываем современный sub и стрелку */
+    .menu-action__sub{ display:none; }
+    .menu-action__arrow{ display:none; }
+
+    /* градиенты как в старом */
+    .menu-action--tests{
+      background: linear-gradient(180deg, #38bdf8, #2563eb);
+    }
+    .menu-action--groups{
+      background: linear-gradient(180deg, #a5b4fc, #6366f1);
+    }
+
+    @media (max-width: 360px){
+      .student-menu-title{ font-size:26px; }
+      .menu-action__title{ font-size:24px; }
+      .menu-action__icon img{ width:100px; height:100px; }
+    }
+  </style>
+</head>
+
+<body>
+<div class="phone">
+  <div class="phone__top"></div>
+
+  <div class="screen student-menu-screen">
+
+    <div class="student-top-cards">
+      <a href="{% url 'student_profile' %}" class="student-top-card">
+        <img src="{% static 'img/profile.png' %}" alt="{% trans 'Profile' %}">
+        <span>{% trans "Profile" %}</span>
+      </a>
+
+      <a href="{% url 'settings' %}" class="student-top-card">
+        <img src="{% static 'img/settings.png' %}" alt="{% trans 'Settings' %}">
+        <span>{% trans "Settings" %}</span>
+      </a>
+    </div>
+
+    <div class="student-menu-title">{% trans "Main menu" %}</div>
+
+    <div class="menu-actions">
+
+      <a href="{% url 'student_tests' %}" class="menu-action menu-action--tests">
+        <div class="menu-action__icon">
+          <img src="{% static 'img/student_tests.png' %}" alt="{% trans 'Tests' %}">
+        </div>
+        <div class="menu-action__text">
+          <div class="menu-action__title">{% trans "Tests" %}</div>
+        </div>
+      </a>
+
+      <a href="{% url 'student_my_group' %}" class="menu-action menu-action--groups">
+        <div class="menu-action__icon">
+          <img src="{% static 'img/group.png' %}" alt="{% trans 'My group' %}">
+        </div>
+        <div class="menu-action__text">
+          <div class="menu-action__title">{% trans "My group" %}</div>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="phone__bottom"></div>
+</div>
+</body>
+</html>

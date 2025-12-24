@@ -1,0 +1,1205 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-19 08:24+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: .\webapp\templates\webapp\add_questions.html:6
+#: .\webapp\templates\webapp\add_questions.html:14
+msgid "Add questions"
+msgstr "Сұрақтарды қосу"
+
+#: .\webapp\templates\webapp\add_questions.html:16
+#: .\webapp\templates\webapp\edit_question.html:21
+#: .\webapp\templates\webapp\student_tests.html:299
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:91
+msgid "Test"
+msgstr "Тест"
+
+#: .\webapp\templates\webapp\add_questions.html:32
+msgid "correct"
+msgstr "дұрыс"
+
+#: .\webapp\templates\webapp\add_questions.html:36
+msgid "no answers yet"
+msgstr "әзірге жауаптар жоқ"
+
+#: .\webapp\templates\webapp\add_questions.html:48
+#: .\webapp\templates\webapp\student\tests.html:215
+msgid "Question"
+msgstr "Сұрақ"
+
+#: .\webapp\templates\webapp\add_questions.html:51
+msgid "Type question here"
+msgstr "Сұрақты осында енгізіңіз"
+
+#: .\webapp\templates\webapp\add_questions.html:56
+msgid "Answers (choose correct)"
+msgstr "Жауаптар (дұрысын таңдаңыз)"
+
+#: .\webapp\templates\webapp\add_questions.html:63
+msgid "Answer 1"
+msgstr "Жауап 1"
+
+#: .\webapp\templates\webapp\add_questions.html:72
+msgid "Answer 2"
+msgstr "Жауап 2"
+
+#: .\webapp\templates\webapp\add_questions.html:81
+msgid "Answer 3"
+msgstr "Жауап 3"
+
+#: .\webapp\templates\webapp\add_questions.html:90
+msgid "Answer 4"
+msgstr "Жауап 4"
+
+#: .\webapp\templates\webapp\add_questions.html:99
+msgid "Add question"
+msgstr "Сұрақ қосу"
+
+#: .\webapp\templates\webapp\add_questions.html:108
+msgid "Finish & preview"
+msgstr "Аяқтау және алдын ала қарау"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:6
+msgid "Adaptive test"
+msgstr "Бейімделмелі тест"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:84
+#: .\webapp\templates\webapp\create_test.html:58
+#: .\webapp\templates\webapp\student\tests.html:214
+#: .\webapp\templates\webapp\student_tests.html:301
+#: .\webapp\templates\webapp\teacher_tests.html:203
+#: .\webapp\templates\webapp\topic_form.html:47
+#: .\webapp\templates\webapp\topics_list.html:35
+msgid "Difficulty"
+msgstr "Қиындық деңгейі"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:88
+msgid "Python"
+msgstr "Python"
+
+#: .\webapp\templates\webapp\basic_adaptive_test.html:91
+msgid "difficulty"
+msgstr "қиындық деңгейі"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:6
+#: .\webapp\templates\webapp\test_finish.html:7
+msgid "Test Result"
+msgstr "Тест нәтижесі"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:91
+msgid "Test completed"
+msgstr "Тест аяқталды"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:100
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:134
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:107
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:106
+#: .\webapp\templates\webapp\test_preview.html:293
+msgid "Correct"
+msgstr "Дұрыс"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:106
+msgid "Incorrect"
+msgstr "Қате"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:112
+msgid "Total"
+msgstr "Барлығы"
+
+#: .\webapp\templates\webapp\basic_test_finish.html:118
+#: .\webapp\templates\webapp\test_finish.html:138
+msgid "Go to main menu"
+msgstr "Басты мәзірге өту"
+
+#: .\webapp\templates\webapp\change_profile_data.html:6
+#: .\webapp\templates\webapp\change_profile_data.html:89
+msgid "Change profile data"
+msgstr "Профиль деректерін өзгерту"
+
+#: .\webapp\templates\webapp\change_profile_data.html:90
+msgid "Update your email or password"
+msgstr "Email немесе құпиясөзді жаңартыңыз"
+
+#: .\webapp\templates\webapp\change_profile_data.html:98
+msgid "Enter current email:"
+msgstr "Ағымдағы email енгізіңіз:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:99
+msgid "your email"
+msgstr "сіздің email"
+
+#: .\webapp\templates\webapp\change_profile_data.html:101
+msgid "Enter current password:"
+msgstr "Ағымдағы құпиясөзді енгізіңіз:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:102
+msgid "your password"
+msgstr "сіздің құпиясөзіңіз"
+
+#: .\webapp\templates\webapp\change_profile_data.html:105
+#: .\webapp\templates\webapp\create_test.html:66
+msgid "Next"
+msgstr "Келесі"
+
+#: .\webapp\templates\webapp\change_profile_data.html:106
+#: .\webapp\templates\webapp\change_profile_data.html:126
+#: .\webapp\templates\webapp\student_progress.html:82
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:126
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:127
+#: .\webapp\templates\webapp\teacher_student_profile.html:123
+#: .\webapp\templates\webapp\topic_form.html:60
+msgid "Back"
+msgstr "Артқа"
+
+#: .\webapp\templates\webapp\change_profile_data.html:118
+msgid "Enter new email:"
+msgstr "Жаңа email енгізіңіз:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:119
+msgid "new email"
+msgstr "жаңа email"
+
+#: .\webapp\templates\webapp\change_profile_data.html:121
+msgid "Enter new password:"
+msgstr "Жаңа құпиясөз енгізіңіз:"
+
+#: .\webapp\templates\webapp\change_profile_data.html:122
+msgid "new password"
+msgstr "жаңа құпиясөз"
+
+#: .\webapp\templates\webapp\change_profile_data.html:125
+msgid "Update"
+msgstr "Жаңарту"
+
+#: .\webapp\templates\webapp\create_group.html:6
+#: .\webapp\templates\webapp\create_group.html:16
+#: .\webapp\templates\webapp\create_group.html:38
+#: .\webapp\templates\webapp\teacher_groups.html:246
+#: .\webapp\templates\webapp\teacher_groups.html:312
+msgid "Create group"
+msgstr "Топ құру"
+
+#: .\webapp\templates\webapp\create_group.html:26
+msgid "Name of group"
+msgstr "Топтың атауы"
+
+#: .\webapp\templates\webapp\create_group.html:29
+msgid "e.g. PO2401"
+msgstr "мысалы: PO2401"
+
+#: .\webapp\templates\webapp\create_group.html:33
+#: .\webapp\templates\webapp\login.html:86
+#: .\webapp\templates\webapp\login.html:88
+#: .\webapp\templates\webapp\login_role.html:113
+#: .\webapp\templates\webapp\login_role.html:115
+#: .\webapp\templates\webapp\statistics.html:136
+#: .\webapp\templates\webapp\student_my_group.html:208
+#: .\webapp\templates\webapp\teacher_auth.html:6
+#: .\webapp\templates\webapp\teacher_groups.html:6
+#: .\webapp\templates\webapp\teacher_login.html:6
+#: .\webapp\templates\webapp\teacher_menu.html:6
+#: .\webapp\templates\webapp\teacher_profile.html:6
+#: .\webapp\templates\webapp\teacher_profile.html:165
+#: .\webapp\templates\webapp\teacher_profile.html:166
+#: .\webapp\templates\webapp\teacher_register.html:6
+#: .\webapp\templates\webapp\teacher_student_profile.html:94
+msgid "Teacher"
+msgstr "Оқытушы"
+
+#: .\webapp\templates\webapp\create_group.html:41
+msgid "Back to groups"
+msgstr "Топтарға қайту"
+
+#: .\webapp\templates\webapp\create_test.html:6
+#: .\webapp\templates\webapp\create_test.html:16
+#: .\webapp\templates\webapp\teacher_groups.html:247
+#: .\webapp\templates\webapp\teacher_menu.html:158
+#: .\webapp\templates\webapp\teacher_menu.html:159
+msgid "Create test"
+msgstr "Тест құру"
+
+#: .\webapp\templates\webapp\create_test.html:20
+msgid "Test has been created successfully"
+msgstr "Тест сәтті құрылды"
+
+#: .\webapp\templates\webapp\create_test.html:28
+msgid "Test name"
+msgstr "Тест атауы"
+
+#: .\webapp\templates\webapp\create_test.html:30
+msgid "Beginner level (Python basics)"
+msgstr "Бастапқы деңгей (Python негіздері)"
+
+#: .\webapp\templates\webapp\create_test.html:34
+#: .\webapp\templates\webapp\statistics.html:147
+#: .\webapp\templates\webapp\student_my_group.html:254
+#: .\webapp\templates\webapp\student_progress.html:70
+#: .\webapp\templates\webapp\student_tests.html:300
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:92
+#: .\webapp\templates\webapp\teacher_student_profile.html:100
+#: .\webapp\templates\webapp\teacher_tests.html:199
+msgid "Topic"
+msgstr "Тақырып"
+
+#: .\webapp\templates\webapp\create_test.html:36
+msgid "Select topic"
+msgstr "Тақырыпты таңдаңыз"
+
+#: .\webapp\templates\webapp\create_test.html:44
+msgid "Time limit (minutes)"
+msgstr "Уақыт шектеуі (минут)"
+
+#: .\webapp\templates\webapp\create_test.html:46
+#: .\webapp\templates\webapp\teacher_tests.html:216
+msgid "No limit"
+msgstr "Шектеусіз"
+
+#: .\webapp\templates\webapp\create_test.html:47
+#: .\webapp\templates\webapp\create_test.html:48
+#: .\webapp\templates\webapp\create_test.html:49
+#: .\webapp\templates\webapp\create_test.html:50
+#: .\webapp\templates\webapp\create_test.html:51
+#: .\webapp\templates\webapp\create_test.html:52
+#: .\webapp\templates\webapp\create_test.html:53
+msgid "min"
+msgstr "мин"
+
+#: .\webapp\templates\webapp\create_test.html:60
+msgid "Beginner"
+msgstr "Бастапқы"
+
+#: .\webapp\templates\webapp\create_test.html:61
+msgid "Medium"
+msgstr "Орта"
+
+#: .\webapp\templates\webapp\create_test.html:62
+msgid "Advanced"
+msgstr "Жоғары"
+
+#: .\webapp\templates\webapp\create_test.html:70
+#: .\webapp\templates\webapp\settings.html:138
+#: .\webapp\templates\webapp\statistics.html:164
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:136
+#: .\webapp\templates\webapp\student_menu.html:6
+#: .\webapp\templates\webapp\student_menu.html:197
+#: .\webapp\templates\webapp\student_my_group.html:272
+#: .\webapp\templates\webapp\student_profile.html:68
+#: .\webapp\templates\webapp\student_tests.html:318
+#: .\webapp\templates\webapp\teacher_groups.html:307
+#: .\webapp\templates\webapp\teacher_groups.html:315
+#: .\webapp\templates\webapp\teacher_menu.html:6
+#: .\webapp\templates\webapp\teacher_menu.html:149
+#: .\webapp\templates\webapp\teacher_profile.html:195
+#: .\webapp\templates\webapp\teacher_profile.html:197
+#: .\webapp\templates\webapp\teacher_students.html:206
+#: .\webapp\templates\webapp\teacher_tests.html:243
+#: .\webapp\templates\webapp\test_take.html:250
+#: .\webapp\templates\webapp\topics_list.html:64
+msgid "Main menu"
+msgstr "Басты мәзір"
+
+#: .\webapp\templates\webapp\edit_question.html:6
+#: .\webapp\templates\webapp\edit_question.html:16
+msgid "Edit question"
+msgstr "Сұрақты өңдеу"
+
+#: .\webapp\templates\webapp\edit_question.html:18
+msgid "You can change the text of the question and answers."
+msgstr "Сұрақ пен жауаптардың мәтінін өзгерте аласыз."
+
+#: .\webapp\templates\webapp\edit_question.html:28
+msgid "Question text"
+msgstr "Сұрақ мәтіні"
+
+#: .\webapp\templates\webapp\edit_question.html:35
+msgid "Answers"
+msgstr "Жауаптар"
+
+#: .\webapp\templates\webapp\edit_question.html:40
+msgid "Answer"
+msgstr "Жауап"
+
+#: .\webapp\templates\webapp\edit_question.html:54
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:115
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:115
+msgid "Correct answer"
+msgstr "Дұрыс жауап"
+
+#: .\webapp\templates\webapp\edit_question.html:58
+msgid "No answers to edit."
+msgstr "Өңдейтін жауаптар жоқ."
+
+#: .\webapp\templates\webapp\edit_question.html:62
+#: .\webapp\templates\webapp\topic_form.html:54
+msgid "Save"
+msgstr "Сақтау"
+
+#: .\webapp\templates\webapp\edit_question.html:68
+msgid "Cancel"
+msgstr "Болдырмау"
+
+#: .\webapp\templates\webapp\index.html:6
+msgid "Welcome"
+msgstr "Қош келдіңіз"
+
+#: .\webapp\templates\webapp\index.html:97
+msgid "CodeSmartStudy hero"
+msgstr "CodeSmartStudy баннері"
+
+#: .\webapp\templates\webapp\index.html:101
+msgid "Welcome to"
+msgstr "Қош келдіңіз"
+
+#: .\webapp\templates\webapp\index.html:105
+msgid "Start"
+msgstr "Бастау"
+
+#: .\webapp\templates\webapp\login.html:6
+#: .\webapp\templates\webapp\login.html:81
+#: .\webapp\templates\webapp\login_role.html:6
+#: .\webapp\templates\webapp\login_role.html:108
+msgid "Login as"
+msgstr "Рөлді таңдап кіру"
+
+#: .\webapp\templates\webapp\login.html:93
+#: .\webapp\templates\webapp\login.html:95
+#: .\webapp\templates\webapp\login_role.html:121
+#: .\webapp\templates\webapp\login_role.html:123
+#: .\webapp\templates\webapp\statistics.html:142
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:117
+#: .\webapp\templates\webapp\student_auth.html:6
+#: .\webapp\templates\webapp\student_login.html:6
+#: .\webapp\templates\webapp\student_login.html:16
+#: .\webapp\templates\webapp\student_menu.html:6
+#: .\webapp\templates\webapp\student_my_group.html:6
+#: .\webapp\templates\webapp\student_profile.html:43
+#: .\webapp\templates\webapp\student_profile.html:44
+#: .\webapp\templates\webapp\student_register.html:6
+#: .\webapp\templates\webapp\student_tests.html:6
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:89
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:89
+#: .\webapp\templates\webapp\teacher_student_profile.html:47
+#: .\webapp\templates\webapp\teacher_student_profile.html:83
+msgid "Student"
+msgstr "Студент"
+
+#: .\webapp\templates\webapp\login_role.html:109
+msgid "Choose your role to continue"
+msgstr "Жалғастыру үшін рөлді таңдаңыз"
+
+#: .\webapp\templates\webapp\login_role.html:116
+msgid "Create tests, manage groups and view statistics"
+msgstr "Тесттер құрыңыз, топтарды басқарыңыз және статистиканы қараңыз"
+
+#: .\webapp\templates\webapp\login_role.html:124
+msgid "Take tests, track progress and see your group"
+msgstr "Тест тапсырыңыз, прогресті қадағалаңыз және өз тобыңызды көріңіз"
+
+#: .\webapp\templates\webapp\schedule_test.html:6
+#, python-format
+msgid "Schedule test – %(test.title)s"
+msgstr "Тестті тағайындау — %(test.title)s"
+
+#: .\webapp\templates\webapp\schedule_test.html:41
+msgid "Schedule test"
+msgstr "Тестті тағайындау"
+
+#: .\webapp\templates\webapp\schedule_test.html:54
+#: .\webapp\templates\webapp\statistics.html:143
+#: .\webapp\templates\webapp\student_my_group.html:203
+#: .\webapp\templates\webapp\student_profile.html:53
+#: .\webapp\templates\webapp\student_tests.html:306
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:90
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:90
+#: .\webapp\templates\webapp\teacher_student_profile.html:57
+#: .\webapp\templates\webapp\teacher_students.html:168
+msgid "Group"
+msgstr "Топ"
+
+#: .\webapp\templates\webapp\schedule_test.html:56
+msgid "Choose group"
+msgstr "Топты таңдаңыз"
+
+#: .\webapp\templates\webapp\schedule_test.html:64
+msgid "Date & time"
+msgstr "Күні мен уақыты"
+
+#: .\webapp\templates\webapp\schedule_test.html:68
+msgid "Schedule"
+msgstr "Тағайындау"
+
+#: .\webapp\templates\webapp\schedule_test.html:72
+msgid "Back to my tests"
+msgstr "Менің тесттеріме қайту"
+
+#: .\webapp\templates\webapp\settings.html:7
+#: .\webapp\templates\webapp\settings.html:83
+#: .\webapp\templates\webapp\student_menu.html:192
+#: .\webapp\templates\webapp\student_menu.html:193
+#: .\webapp\templates\webapp\teacher_menu.html:144
+#: .\webapp\templates\webapp\teacher_menu.html:145
+msgid "Settings"
+msgstr "Баптаулар"
+
+#: .\webapp\templates\webapp\settings.html:90
+msgid "Language"
+msgstr "Тіл"
+
+#: .\webapp\templates\webapp\settings.html:121
+#: .\webapp\templates\webapp\student_login.html:33
+#: .\webapp\templates\webapp\student_register.html:149
+#: .\webapp\templates\webapp\teacher_login.html:110
+#: .\webapp\templates\webapp\teacher_register.html:132
+msgid "Password"
+msgstr "Құпиясөз"
+
+#: .\webapp\templates\webapp\settings.html:128
+msgid "Change profile"
+msgstr "Профильді өзгерту"
+
+#: .\webapp\templates\webapp\settings.html:132
+msgid "Log out"
+msgstr "Шығу"
+
+#: .\webapp\templates\webapp\statistics.html:6
+#: .\webapp\templates\webapp\statistics.html:39
+#: .\webapp\templates\webapp\teacher_menu.html:163
+#: .\webapp\templates\webapp\teacher_menu.html:164
+msgid "Statistics"
+msgstr "Статистика"
+
+#: .\webapp\templates\webapp\statistics.html:45
+msgid "Select test"
+msgstr "Тестті таңдаңыз"
+
+#: .\webapp\templates\webapp\statistics.html:47
+#: .\webapp\templates\webapp\teacher_tests.html:189
+msgid "All tests"
+msgstr "Барлық тесттер"
+
+#: .\webapp\templates\webapp\statistics.html:50
+#: .\webapp\templates\webapp\student_tests.html:244
+msgid "Teacher tests"
+msgstr "Оқытушы тесттері"
+
+#: .\webapp\templates\webapp\statistics.html:64
+#: .\webapp\templates\webapp\student_tests.html:243
+msgid "Basic tests"
+msgstr "Негізгі тесттер"
+
+#: .\webapp\templates\webapp\statistics.html:78
+#: .\webapp\templates\webapp\teacher_students.html:194
+msgid "Select group"
+msgstr "Топты таңдаңыз"
+
+#: .\webapp\templates\webapp\statistics.html:80
+msgid "All groups"
+msgstr "Барлық топтар"
+
+#: .\webapp\templates\webapp\statistics.html:91
+msgid "Select student"
+msgstr "Студентті таңдаңыз"
+
+#: .\webapp\templates\webapp\statistics.html:93
+msgid "All students"
+msgstr "Барлық студенттер"
+
+#: .\webapp\templates\webapp\statistics.html:103
+msgid "Show"
+msgstr "Көрсету"
+
+#: .\webapp\templates\webapp\statistics.html:108
+#: .\webapp\templates\webapp\student_progress.html:38
+msgid "Total attempts"
+msgstr "Жалпы талпыныстар"
+
+#: .\webapp\templates\webapp\statistics.html:113
+#: .\webapp\templates\webapp\student_progress.html:48
+msgid "Average score"
+msgstr "Орташа ұпай"
+
+#: .\webapp\templates\webapp\statistics.html:120
+#: .\webapp\templates\webapp\student_my_group.html:215
+#: .\webapp\templates\webapp\teacher_menu.html:153
+#: .\webapp\templates\webapp\teacher_menu.html:154
+#: .\webapp\templates\webapp\teacher_students.html:148
+msgid "Students"
+msgstr "Студенттер"
+
+#: .\webapp\templates\webapp\statistics.html:125
+#: .\webapp\templates\webapp\student_menu.html:203
+#: .\webapp\templates\webapp\student_menu.html:207
+#: .\webapp\templates\webapp\student_my_group.html:220
+#: .\webapp\templates\webapp\student_tests.html:6
+#: .\webapp\templates\webapp\student_tests.html:240
+msgid "Tests"
+msgstr "Тесттер"
+
+#: .\webapp\templates\webapp\statistics.html:130
+#: .\webapp\templates\webapp\teacher_student_profile.html:88
+msgid "Attempts overview"
+msgstr "Талпыныстар шолуы"
+
+#: .\webapp\templates\webapp\statistics.html:136
+#: .\webapp\templates\webapp\teacher_student_profile.html:94
+msgid "Basic"
+msgstr "Негізгі"
+
+#: .\webapp\templates\webapp\statistics.html:148
+#: .\webapp\templates\webapp\student_tests.html:302
+#: .\webapp\templates\webapp\teacher_student_profile.html:101
+msgid "Author"
+msgstr "Автор"
+
+#: .\webapp\templates\webapp\statistics.html:149
+#: .\webapp\templates\webapp\student_progress.html:74
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:93
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:92
+#: .\webapp\templates\webapp\teacher_student_profile.html:102
+msgid "Score"
+msgstr "Ұпай"
+
+#: .\webapp\templates\webapp\statistics.html:150
+#: .\webapp\templates\webapp\student_progress.html:73
+#: .\webapp\templates\webapp\teacher_student_profile.html:103
+msgid "Date"
+msgstr "Күні"
+
+#: .\webapp\templates\webapp\statistics.html:153
+#: .\webapp\templates\webapp\statistics.html:155
+#: .\webapp\templates\webapp\teacher_student_profile.html:108
+#: .\webapp\templates\webapp\teacher_student_profile.html:113
+msgid "Preview"
+msgstr "Алдын ала қарау"
+
+#: .\webapp\templates\webapp\statistics.html:160
+msgid "No attempts yet."
+msgstr "Әзірге талпыныстар жоқ."
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:6
+msgid "Teacher Test – Result"
+msgstr "Оқытушы тесті — Нәтиже"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:121
+msgid "Teacher test result"
+msgstr "Оқытушы тестінің нәтижесі"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:132
+msgid "Total questions"
+msgstr "Жалпы сұрақ саны"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:133
+msgid "Answered"
+msgstr "Жауап берілді"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:135
+msgid "Wrong (incl. unanswered)"
+msgstr "Қате (жауапсыздарын қоса)"
+
+#: .\webapp\templates\webapp\student\teacher_test_finish.html:138
+msgid "Back to tests"
+msgstr "Тесттерге қайту"
+
+#: .\webapp\templates\webapp\student\tests.html:6
+#: .\webapp\templates\webapp\student_progress.html:65
+msgid "Teacher test"
+msgstr "Оқытушы тесті"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:6
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:114
+msgid "AIStatHelper"
+msgstr "AIStatHelper"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:118
+msgid "Generated"
+msgstr "Жасалды"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:119
+msgid "Python attempts (Teacher)"
+msgstr "Python талпыныстары (Оқытушы)"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:120
+msgid "Python attempts (Basic)"
+msgstr "Python талпыныстары (Негізгі)"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:121
+msgid "Top wrong frequency"
+msgstr "Ең жиі қателер"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:126
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:190
+msgid "Analyze"
+msgstr "Талдау"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:131
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:146
+msgid "Refresh"
+msgstr "Жаңарту"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:141
+msgid "Error"
+msgstr "Қате"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:146
+msgid "Progress has changed. Press"
+msgstr "Прогресс өзгерді. Басып жіберіңіз"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:146
+msgid "to update analysis."
+msgstr "талдауды жаңарту үшін."
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:152
+msgid "Summary"
+msgstr "Қорытынды"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:158
+msgid "Weak topics"
+msgstr "Әлсіз тақырыптар"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:162
+msgid "Why weak"
+msgstr "Неліктен әлсіз"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:163
+msgid "Explanation"
+msgstr "Түсіндірме"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:166
+msgid "Mini tasks"
+msgstr "Шағын тапсырмалар"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:180
+msgid "Priority plan"
+msgstr "Басымдық жоспары"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:190
+msgid "Press"
+msgstr "Басыңыз"
+
+#: .\webapp\templates\webapp\student_ai_stat_helper.html:190
+msgid "to get your personal Python analysis."
+msgstr "жеке Python талдауыңызды алу үшін."
+
+#: .\webapp\templates\webapp\student_auth.html:6
+#: .\webapp\templates\webapp\teacher_auth.html:6
+msgid "Auth choice"
+msgstr "Авторизация таңдауы"
+
+#: .\webapp\templates\webapp\student_auth.html:20
+#: .\webapp\templates\webapp\teacher_auth.html:75
+msgid "Sign in"
+msgstr "Кіру"
+
+#: .\webapp\templates\webapp\student_auth.html:21
+#: .\webapp\templates\webapp\teacher_auth.html:79
+msgid "Registration"
+msgstr "Тіркелу"
+
+#: .\webapp\templates\webapp\student_login.html:6
+#: .\webapp\templates\webapp\student_login.html:16
+#: .\webapp\templates\webapp\student_login.html:41
+#: .\webapp\templates\webapp\student_register.html:178
+#: .\webapp\templates\webapp\teacher_login.html:6
+#: .\webapp\templates\webapp\teacher_login.html:118
+#: .\webapp\templates\webapp\teacher_register.html:148
+msgid "Login"
+msgstr "Кіру"
+
+#: .\webapp\templates\webapp\student_login.html:23
+#: .\webapp\templates\webapp\student_profile.html:60
+#: .\webapp\templates\webapp\student_register.html:159
+#: .\webapp\templates\webapp\teacher_profile.html:175
+#: .\webapp\templates\webapp\teacher_register.html:123
+#: .\webapp\templates\webapp\teacher_student_profile.html:62
+msgid "Email"
+msgstr "Email"
+
+#: .\webapp\templates\webapp\student_login.html:27
+#: .\webapp\templates\webapp\student_register.html:163
+#: .\webapp\templates\webapp\teacher_register.html:127
+msgid "email"
+msgstr "email"
+
+#: .\webapp\templates\webapp\student_login.html:37
+#: .\webapp\templates\webapp\student_register.html:153
+#: .\webapp\templates\webapp\teacher_login.html:114
+#: .\webapp\templates\webapp\teacher_register.html:136
+msgid "password"
+msgstr "құпиясөз"
+
+#: .\webapp\templates\webapp\student_login.html:53
+#: .\webapp\templates\webapp\teacher_login.html:122
+msgid "Don't have an account?"
+msgstr "Аккаунтыңыз жоқ па?"
+
+#: .\webapp\templates\webapp\student_login.html:54
+#: .\webapp\templates\webapp\student_register.html:6
+#: .\webapp\templates\webapp\student_register.html:168
+#: .\webapp\templates\webapp\teacher_login.html:123
+#: .\webapp\templates\webapp\teacher_register.html:6
+#: .\webapp\templates\webapp\teacher_register.html:101
+#: .\webapp\templates\webapp\teacher_register.html:141
+msgid "Register"
+msgstr "Тіркелу"
+
+#: .\webapp\templates\webapp\student_menu.html:187
+#: .\webapp\templates\webapp\student_menu.html:188
+#: .\webapp\templates\webapp\student_profile.html:38
+#: .\webapp\templates\webapp\teacher_menu.html:134
+#: .\webapp\templates\webapp\teacher_menu.html:135
+#: .\webapp\templates\webapp\teacher_profile.html:6
+#: .\webapp\templates\webapp\teacher_profile.html:160
+#: .\webapp\templates\webapp\teacher_student_profile.html:42
+msgid "Profile"
+msgstr "Профиль"
+
+#: .\webapp\templates\webapp\student_menu.html:208
+msgid "View and take tests"
+msgstr "Тесттерді көру және тапсыру"
+
+#: .\webapp\templates\webapp\student_menu.html:216
+#: .\webapp\templates\webapp\student_menu.html:220
+#: .\webapp\templates\webapp\student_my_group.html:6
+#: .\webapp\templates\webapp\student_my_group.html:195
+msgid "My group"
+msgstr "Менің тобым"
+
+#: .\webapp\templates\webapp\student_menu.html:221
+msgid "See your classmates and assigned tests"
+msgstr "Топтастарыңызды және тағайындалған тесттерді көріңіз"
+
+#: .\webapp\templates\webapp\student_my_group.html:198
+msgid "You are not assigned to any group yet."
+msgstr "Сіз әлі ешбір топқа бекітілмегенсіз."
+
+#: .\webapp\templates\webapp\student_my_group.html:227
+msgid "Classmates"
+msgstr "Топтастар"
+
+#: .\webapp\templates\webapp\student_my_group.html:239
+msgid "No classmates in this group yet."
+msgstr "Бұл топта әзірге топтастар жоқ."
+
+#: .\webapp\templates\webapp\student_my_group.html:245
+msgid "Assigned tests"
+msgstr "Тағайындалған тесттер"
+
+#: .\webapp\templates\webapp\student_my_group.html:260
+#: .\webapp\templates\webapp\student_tests.html:308
+#: .\webapp\templates\webapp\teacher_tests.html:207
+msgid "Questions"
+msgstr "Сұрақтар"
+
+#: .\webapp\templates\webapp\student_my_group.html:266
+msgid "No assigned tests yet."
+msgstr "Әзірге тағайындалған тесттер жоқ."
+
+#: .\webapp\templates\webapp\student_profile.html:6
+msgid "Student – Profile"
+msgstr "Студент — Профиль"
+
+#: .\webapp\templates\webapp\student_profile.html:48
+#: .\webapp\templates\webapp\teacher_profile.html:170
+#: .\webapp\templates\webapp\teacher_student_profile.html:52
+msgid "Nickname"
+msgstr "Лақап ат"
+
+#: .\webapp\templates\webapp\student_profile.html:64
+msgid "Progress"
+msgstr "Прогресс"
+
+#: .\webapp\templates\webapp\student_progress.html:6
+msgid "Student – Progress"
+msgstr "Студент — Прогресс"
+
+#: .\webapp\templates\webapp\student_progress.html:34
+msgid "My progress"
+msgstr "Менің прогрессім"
+
+#: .\webapp\templates\webapp\student_progress.html:43
+msgid "Completed tests"
+msgstr "Аяқталған тесттер"
+
+#: .\webapp\templates\webapp\student_progress.html:53
+msgid "Best result"
+msgstr "Ең жақсы нәтиже"
+
+#: .\webapp\templates\webapp\student_progress.html:58
+msgid "History"
+msgstr "Тарих"
+
+#: .\webapp\templates\webapp\student_progress.html:65
+msgid "Basic test"
+msgstr "Негізгі тест"
+
+#: .\webapp\templates\webapp\student_progress.html:78
+msgid "You haven't taken any tests yet."
+msgstr "Сіз әлі бірде-бір тест тапсырмадыңыз."
+
+#: .\webapp\templates\webapp\student_register.html:130
+msgid "Create account"
+msgstr "Аккаунт құру"
+
+#: .\webapp\templates\webapp\student_register.html:131
+msgid "Register as a student to start taking tests"
+msgstr "Тест тапсыруды бастау үшін студент ретінде тіркеліңіз"
+
+#: .\webapp\templates\webapp\student_register.html:139
+#: .\webapp\templates\webapp\teacher_login.html:101
+#: .\webapp\templates\webapp\teacher_register.html:114
+msgid "Username"
+msgstr "Пайдаланушы аты"
+
+#: .\webapp\templates\webapp\student_register.html:143
+#: .\webapp\templates\webapp\teacher_login.html:105
+#: .\webapp\templates\webapp\teacher_register.html:118
+msgid "username"
+msgstr "пайдаланушы аты"
+
+#: .\webapp\templates\webapp\student_register.html:177
+#: .\webapp\templates\webapp\teacher_register.html:146
+msgid "Already have an account?"
+msgstr "Аккаунтыңыз бар ма?"
+
+#: .\webapp\templates\webapp\student_tests.html:252
+msgid "Python Basics"
+msgstr "Python негіздері"
+
+#: .\webapp\templates\webapp\student_tests.html:262
+msgid "Logic and Data Structures"
+msgstr "Логика және деректер құрылымдары"
+
+#: .\webapp\templates\webapp\student_tests.html:272
+msgid "Files, Exceptions, Functions"
+msgstr "Файлдар, ерекшеліктер, функциялар"
+
+#: .\webapp\templates\webapp\student_tests.html:294
+#: .\webapp\templates\webapp\student_tests.html:295
+#: .\webapp\templates\webapp\student_tests.html:395
+msgid "Locked"
+msgstr "Құлыптаулы"
+
+#: .\webapp\templates\webapp\student_tests.html:307
+msgid "Time"
+msgstr "Уақыт"
+
+#: .\webapp\templates\webapp\student_tests.html:314
+msgid "No teacher tests have been scheduled for your group yet."
+msgstr "Сіздің тобыңызға әзірге оқытушы тесттері тағайындалмаған."
+
+#: .\webapp\templates\webapp\student_tests.html:325
+#: .\webapp\templates\webapp\student_tests.html:405
+msgid "Test is locked yet"
+msgstr "Тест әлі құлыптаулы"
+
+#: .\webapp\templates\webapp\student_tests.html:386
+msgid "Open"
+msgstr "Ашу"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:6
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:86
+msgid "Attempt preview"
+msgstr "Талпынысты алдын ала қарау"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:94
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:93
+msgid "Started"
+msgstr "Басталды"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:95
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:94
+msgid "Finished"
+msgstr "Аяқталды"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:102
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:101
+#, python-format
+msgid "Q%(n)s."
+msgstr "%(n)s-сұрақ."
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:107
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:106
+msgid "Wrong"
+msgstr "Қате"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:112
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:111
+msgid "Student chose"
+msgstr "Студент таңдады"
+
+#: .\webapp\templates\webapp\teacher_attempt_preview.html:122
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:123
+msgid "No answers saved for this attempt."
+msgstr "Бұл талпыныс үшін жауаптар сақталмаған."
+
+#: .\webapp\templates\webapp\teacher_auth.html:70
+msgid "Choose an option to continue"
+msgstr "Жалғастыру үшін опцияны таңдаңыз"
+
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:6
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:86
+msgid "Basic attempt preview"
+msgstr "Негізгі талпынысты алдын ала қарау"
+
+#: .\webapp\templates\webapp\teacher_basic_attempt_preview.html:91
+msgid "Topic code"
+msgstr "Тақырып коды"
+
+#: .\webapp\templates\webapp\teacher_groups.html:6
+#: .\webapp\templates\webapp\teacher_groups.html:212
+#: .\webapp\templates\webapp\teacher_menu.html:139
+#: .\webapp\templates\webapp\teacher_menu.html:140
+msgid "Groups"
+msgstr "Топтар"
+
+#: .\webapp\templates\webapp\teacher_groups.html:230
+msgid "Open group"
+msgstr "Топты ашу"
+
+#: .\webapp\templates\webapp\teacher_groups.html:235
+msgid "students"
+msgstr "студенттер"
+
+#: .\webapp\templates\webapp\teacher_groups.html:241
+msgid "No groups yet."
+msgstr "Әзірге топтар жоқ."
+
+#: .\webapp\templates\webapp\teacher_groups.html:270
+#: .\webapp\templates\webapp\teacher_groups.html:271
+#: .\webapp\templates\webapp\teacher_students.html:180
+#: .\webapp\templates\webapp\teacher_students.html:181
+msgid "Open profile"
+msgstr "Профильді ашу"
+
+#: .\webapp\templates\webapp\teacher_groups.html:282
+msgid "No students in this group yet."
+msgstr "Бұл топта әзірге студенттер жоқ."
+
+#: .\webapp\templates\webapp\teacher_groups.html:288
+msgid "Remove selected"
+msgstr "Таңдалғандарды жою"
+
+#: .\webapp\templates\webapp\teacher_groups.html:292
+msgid "Restore to"
+msgstr "Қайта қалпына келтіру:"
+
+#: .\webapp\templates\webapp\teacher_groups.html:303
+msgid "Restore selected"
+msgstr "Таңдалғандарды қалпына келтіру"
+
+#: .\webapp\templates\webapp\teacher_groups.html:310
+msgid "Create a group to start."
+msgstr "Бастау үшін топ құрыңыз."
+
+#: .\webapp\templates\webapp\teacher_login.html:87
+msgid "Teacher login"
+msgstr "Оқытушы ретінде кіру"
+
+#: .\webapp\templates\webapp\teacher_login.html:91
+msgid "Enter your credentials to continue"
+msgstr "Жалғастыру үшін деректеріңізді енгізіңіз"
+
+#: .\webapp\templates\webapp\teacher_menu.html:168
+#: .\webapp\templates\webapp\teacher_menu.html:169
+#: .\webapp\templates\webapp\topic_form.html:7
+#: .\webapp\templates\webapp\topic_form.html:26
+#: .\webapp\templates\webapp\topics_list.html:6
+#: .\webapp\templates\webapp\topics_list.html:24
+msgid "Topics"
+msgstr "Тақырыптар"
+
+#: .\webapp\templates\webapp\teacher_profile.html:181
+msgid "Number of tests"
+msgstr "Тесттер саны"
+
+#: .\webapp\templates\webapp\teacher_profile.html:185
+msgid "Number of groups"
+msgstr "Топтар саны"
+
+#: .\webapp\templates\webapp\teacher_profile.html:191
+#: .\webapp\templates\webapp\teacher_tests.html:188
+msgid "My tests"
+msgstr "Менің тесттерім"
+
+#: .\webapp\templates\webapp\teacher_register.html:102
+msgid "Teacher account"
+msgstr "Оқытушы аккаунты"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:6
+msgid "Student Profile"
+msgstr "Студент профилі"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:68
+msgid "Attempts"
+msgstr "Талпыныстар"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:72
+msgid "Average"
+msgstr "Орташа"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:79
+msgid "Best"
+msgstr "Ең жақсы"
+
+#: .\webapp\templates\webapp\teacher_student_profile.html:119
+msgid "No progress yet."
+msgstr "Әзірге прогресс жоқ."
+
+#: .\webapp\templates\webapp\teacher_students.html:6
+msgid "Teacher – Students"
+msgstr "Оқытушы — Студенттер"
+
+#: .\webapp\templates\webapp\teacher_students.html:187
+msgid "No students yet."
+msgstr "Әзірге студенттер жоқ."
+
+#: .\webapp\templates\webapp\teacher_students.html:192
+msgid "Add selected students to group"
+msgstr "Таңдалған студенттерді топқа қосу"
+
+#: .\webapp\templates\webapp\teacher_students.html:202
+msgid "Add to group"
+msgstr "Топқа қосу"
+
+#: .\webapp\templates\webapp\teacher_tests.html:6
+msgid "Teacher – My tests"
+msgstr "Оқытушы — Менің тесттерім"
+
+#: .\webapp\templates\webapp\teacher_tests.html:211
+msgid "Time limit"
+msgstr "Уақыт шектеуі"
+
+#: .\webapp\templates\webapp\teacher_tests.html:225
+msgid "Schedule / Reschedule"
+msgstr "Тағайындау / Қайта тағайындау"
+
+#: .\webapp\templates\webapp\teacher_tests.html:232
+#: .\webapp\templates\webapp\test_preview.html:303
+#: .\webapp\templates\webapp\topics_list.html:50
+msgid "Delete"
+msgstr "Жою"
+
+#: .\webapp\templates\webapp\teacher_tests.html:238
+msgid "No tests available."
+msgstr "Қолжетімді тесттер жоқ."
+
+#: .\webapp\templates\webapp\test_finish.html:122
+msgid "Test completed!"
+msgstr "Тест аяқталды!"
+
+#: .\webapp\templates\webapp\test_finish.html:126
+msgid "Beginner level"
+msgstr "Бастапқы деңгей"
+
+#: .\webapp\templates\webapp\test_preview.html:6
+#, python-format
+msgid "Preview – %(title)s"
+msgstr "Алдын ала қарау — %(title)s"
+
+#: .\webapp\templates\webapp\test_preview.html:265
+msgid "Test preview"
+msgstr "Тестті алдын ала қарау"
+
+#: .\webapp\templates\webapp\test_preview.html:266
+msgid "Review questions before publishing"
+msgstr "Жарияламас бұрын сұрақтарды қарап шығыңыз"
+
+#: .\webapp\templates\webapp\test_preview.html:270
+#, python-format
+msgid "Test: %(title)s"
+msgstr "Тест: %(title)s"
+
+#: .\webapp\templates\webapp\test_preview.html:273
+#, python-format
+msgid "Questions: %(qcount)s"
+msgid_plural "Questions: %(qcount)s"
+msgstr[0] "Сұрақтар: %(qcount)s"
+msgstr[1] "Сұрақтар: %(qcount)s"
+
+#: .\webapp\templates\webapp\test_preview.html:297
+msgid "No answers yet"
+msgstr "Әзірге жауаптар жоқ"
+
+#: .\webapp\templates\webapp\test_preview.html:302
+#: .\webapp\templates\webapp\topic_form.html:7
+#: .\webapp\templates\webapp\topics_list.html:44
+msgid "Edit"
+msgstr "Өңдеу"
+
+#: .\webapp\templates\webapp\test_preview.html:308
+msgid "No questions yet."
+msgstr "Әзірге сұрақтар жоқ."
+
+#: .\webapp\templates\webapp\test_preview.html:313
+msgid "Add another question"
+msgstr "Тағы бір сұрақ қосу"
+
+#: .\webapp\templates\webapp\test_preview.html:320
+msgid "Publish & go to main menu"
+msgstr "Жариялау және басты мәзірге өту"
+
+#: .\webapp\templates\webapp\test_preview.html:324
+msgid "View my tests"
+msgstr "Менің тесттерімді көру"
+
+#: .\webapp\templates\webapp\test_take.html:6
+#, python-format
+msgid "%(name)s – Test"
+msgstr "%(name)s — Тест"
+
+#: .\webapp\templates\webapp\test_take.html:228
+#, python-format
+msgid "Question %(qi)s / %(qt)s"
+msgstr "Сұрақ %(qi)s / %(qt)s"
+
+#: .\webapp\templates\webapp\test_take.html:230
+msgid "ID"
+msgstr "ID"
+
+#: .\webapp\templates\webapp\topic_form.html:7
+msgid "Create"
+msgstr "Құру"
+
+#: .\webapp\templates\webapp\topic_form.html:30
+msgid "Edit topic"
+msgstr "Тақырыпты өңдеу"
+
+#: .\webapp\templates\webapp\topic_form.html:32
+msgid "Create a topic"
+msgstr "Тақырып құру"
+
+#: .\webapp\templates\webapp\topic_form.html:40
+#: .\webapp\templates\webapp\topic_form.html:42
+msgid "Topic name"
+msgstr "Тақырып атауы"
+
+#: .\webapp\templates\webapp\topic_form.html:49
+msgid "e.g. Beginner, Intermediate"
+msgstr "мысалы: Бастапқы, Орта"
+
+#: .\webapp\templates\webapp\topics_list.html:26
+msgid "All topics"
+msgstr "Барлық тақырыптар"
+
+#: .\webapp\templates\webapp\topics_list.html:55
+msgid "No topics yet."
+msgstr "Әзірге тақырыптар жоқ."
+
+#: .\webapp\templates\webapp\topics_list.html:60
+msgid "Create topic"
+msgstr "Тақырып құру"
